@@ -1,0 +1,1 @@
+{"code": "return pickle.loads(pickled)\n\n\nurlpatterns = [\n    url(r'^get-pickle-data/$', getPickleData, name='get_pickle_data'),\n]"}

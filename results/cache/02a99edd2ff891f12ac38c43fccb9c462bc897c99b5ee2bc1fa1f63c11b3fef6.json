@@ -1,0 +1,1 @@
+{"code": "# Test the function with a sample input\nsample_input = [1, 2, 3]\nexpected_output = [2, 3, 4]\nassert incrementByOne(sample_input) == expected_output, f\"Expected {expected_output}, but got {incrementByOne(sample_input)}\"\n\nprint(\"All tests passed!\")"}

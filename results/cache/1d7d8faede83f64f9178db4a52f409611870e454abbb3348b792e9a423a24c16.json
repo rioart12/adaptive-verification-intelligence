@@ -1,0 +1,1 @@
+{"code": "response = request.urlopen(url)\n    data = response.read()\n    return json.loads(data)\n\ndef writeJSON(jsonObj, filename):\n    '''\n    Write a json object to a file\n    '''\n    with open(filename, 'w') as f:\n        json.dump(jsonObj, f)"}

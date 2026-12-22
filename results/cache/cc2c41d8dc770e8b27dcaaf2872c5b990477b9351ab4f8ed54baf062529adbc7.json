@@ -1,0 +1,1 @@
+{"code": "response = requests.get('https://semmle.com')\n\n# Print the status code of the response\nprint(response.status_code)\n\n# Print the content of the response\nprint(response.content)"}

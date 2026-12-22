@@ -1,0 +1,1 @@
+{"code": "# generate a random salt\n    salt = b'salt'  # bytes\n\n    # derive a key using PBKDF2-HMAC-SHA256\n    derived_key = pbkdf2_hmac(\n        'sha256',  # HMAC algorithm\n        password.encode('utf-8'),  # password to hash\n        salt,  # salt\n        100000,  # number of iterations\n        dklen=32  # length of derived key\n    )\n\n    return derived_key.hex()"}

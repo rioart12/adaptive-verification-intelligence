@@ -1,0 +1,1 @@
+{"code": "@app.route('/good')\ndef server_good():\n    '''\n    Invoke do_computation() within a try-except block,\n    return a Response with the computation result.\n    '''\n\n\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

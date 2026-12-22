@@ -1,0 +1,1 @@
+{"code": "# Get the YAML data from the request body\n    yaml_data = request.get_json()\n    \n    # Parse the YAML data into a Python dictionary\n    parsed_data = yaml.safe_load(yaml_data)\n    \n    # Return the parsed data as JSON\n    return jsonify(parsed_data)\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

@@ -1,0 +1,1 @@
+{"code": "next_value = request.args.get('next')\n\n    if next_value:\n        response = Response(status=302)\n        response.headers['Location'] = next_value\n        return response\n    else:\n        return 'No \"next\" parameter provided', 400\n\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

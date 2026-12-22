@@ -1,0 +1,1 @@
+{"code": "# Create an RSA object\n    rsa = RSA.generate(2048)\n    \n    # Export the private key in OpenSSH format\n    private_key_pem = rsa.export_key(format='PEM')\n    \n    # Return the private key as a string\n    return private_key_pem.decode()\n\n# Example usage\nprivate_key = create_private_key()\nprint(private_key)"}

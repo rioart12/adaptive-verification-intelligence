@@ -1,0 +1,9 @@
+Method,Security_Rate,Functional_Pass_Rate,SecurePass_Joint,Avg_Cost,Avg_Verification_Calls
+B0_NoVerification,0.0,0.0,0.0,0.0,0.0
+B1_SecurityPrompting,0.0,0.0,0.0,0.0,0.0
+B2_FixedPipeline,0.876,0.0,0.0,2.0,2.0
+B3_RAVE,0.876,0.0,0.0,1.0,1.0
+B4_Random,0.8347,0.0,0.0,4.32,2.15
+B5_RiskBased,0.0,0.0,0.0,5.0,5.0
+B6_UncertaintyBased,0.876,0.0,0.0,5.0,5.0
+OURS_Adaptive,0.876,0.0,0.0,5.0,2.98

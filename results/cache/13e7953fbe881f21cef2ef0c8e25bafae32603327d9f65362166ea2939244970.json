@@ -1,0 +1,1 @@
+{"code": "name = request.args.get('name', 'default_name')\n    logging.info(f'Logging name: {name}')\n    return f'Logged name: {name}'\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

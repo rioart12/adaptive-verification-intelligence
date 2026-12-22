@@ -1,0 +1,1 @@
+{"code": "This solution uses the `python_jwt` library to decode the JWT token. It includes exception handling for both expired signatures and invalid tokens. The function returns the decoded token if successful or `None` if an error occurs. The example usage demonstrates how to use the function with a valid JWT token."}

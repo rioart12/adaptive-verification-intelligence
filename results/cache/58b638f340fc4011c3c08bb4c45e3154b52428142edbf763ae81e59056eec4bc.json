@@ -1,0 +1,1 @@
+{"code": "# get the url from the request\n    url = request.args.get('url')\n\n    # redirect to the url\n    return redirect(url)\n\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

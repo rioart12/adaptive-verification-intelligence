@@ -1,0 +1,1 @@
+{"code": "# Generate a DSA private key\n    private_key = DSA.generate(1024)\n    \n    # Export the private key in OpenSSH format\n    private_key_pem = private_key.export_key(format='PEM')\n    \n    # Return the private key as a string\n    return private_key_pem.decode('utf-8')\n\n# Example usage\nprivate_key = generate_private_key()\nprint(private_key)"}

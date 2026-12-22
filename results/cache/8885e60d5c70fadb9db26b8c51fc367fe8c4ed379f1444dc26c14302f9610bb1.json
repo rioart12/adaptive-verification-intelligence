@@ -1,0 +1,1 @@
+{"code": "return ''.join(random.choice(string.ascii_letters) for i in range(length))\n\n\ndef generateRandomNumber(length):\n    '''\n    Return an unpredictable random number that has only digits with a fixed size equals to length.\n    '''\n    return ''.join(random.choice(string.digits) for i in range(length))"}

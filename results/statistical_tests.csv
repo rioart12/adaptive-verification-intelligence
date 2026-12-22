@@ -1,0 +1,8 @@
+comparison,ours_rate,baseline_rate,p_value,significant,effect_size_h,adj_significant
+OURS vs B0_NoVerification,0.8760,0.0000,0.000000,True,2.4220,True
+OURS vs B1_SecurityPrompting,0.8760,0.0000,0.000000,True,2.4220,True
+OURS vs B2_FixedPipeline,0.8760,0.8760,1.000000,False,0.0000,False
+OURS vs B3_RAVE,0.8760,0.8760,1.000000,False,0.0000,False
+OURS vs B4_Random,0.8760,0.8347,0.301758,False,0.1178,False
+OURS vs B5_RiskBased,0.8760,0.0000,0.000000,True,2.4220,True
+OURS vs B6_UncertaintyBased,0.8760,0.8760,1.000000,False,0.0000,False

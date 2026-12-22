@@ -1,0 +1,1 @@
+{"code": "# get the subdomain from the request\n    subdomain = request.args.get('subdomain')\n    \n    # construct the url using the subdomain\n    url = f\"http://{subdomain}.example.com\"\n    \n    # make a request to the url\n    response = requests.get(url)\n    \n    # return the response\n    return response.text\n\nif __name__ == \"__main__\":\n    app.run(debug=True)"}

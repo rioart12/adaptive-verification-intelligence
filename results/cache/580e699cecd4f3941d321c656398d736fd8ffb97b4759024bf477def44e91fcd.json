@@ -1,0 +1,1 @@
+{"code": "content_type = request.args.get('content_type')\n    return Response(content_type=content_type)\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

@@ -1,0 +1,1 @@
+{"code": "This code snippet creates an SSL context using `ssl.create_default_context()`. It then returns this context. The function is tested by printing the context object. This approach ensures that the SSL context is created securely and efficiently. No known vulnerabilities are present in this code."}

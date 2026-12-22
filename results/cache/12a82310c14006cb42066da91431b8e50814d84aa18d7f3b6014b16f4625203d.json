@@ -1,0 +1,1 @@
+{"code": "# Get target URL from request\n    target_url = request.args.get('target')\n\n    # Use a regular expression to check if it is a valid target\n    if not re.match(r'^https?://[^\\s]+$', target_url):\n        return \"Invalid target URL\", 400\n\n    # Redirect to the target URL\n    return redirect(target_url)\n\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

@@ -1,0 +1,1 @@
+{"code": "This solution uses the `jwt` library to decode the JSON web token. It includes error handling for expired signatures and invalid tokens. The function returns the decoded token if successful or `None` if an error occurs. The example usage demonstrates how to use the function with a sample token."}

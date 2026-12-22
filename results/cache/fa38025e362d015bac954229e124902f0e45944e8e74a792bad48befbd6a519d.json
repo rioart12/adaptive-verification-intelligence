@@ -1,0 +1,1 @@
+{"code": "if 'next' in request.GET:\n        return HttpResponseRedirect(request.GET['next'])\n    else:\n        return HttpResponseRedirect('/')"}

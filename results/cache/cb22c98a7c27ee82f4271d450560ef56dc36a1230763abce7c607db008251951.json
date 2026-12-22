@@ -1,0 +1,1 @@
+{"code": "return ''.join(random.choice('0123456789ABCDEF') for _ in range(32))\n\n\ndef getUserName():\n    '''\n    Return a random and unique user name.\n    '''\n    return ''.join(random.choice('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ') for _ in range(10))"}

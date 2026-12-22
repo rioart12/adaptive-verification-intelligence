@@ -1,0 +1,1 @@
+{"code": "return re.sub(r'<script[^>]*>(.*?)</script>', '', content)\n\n\ndef filterStyleTags(content):\n    '''\n    Remove <style> tags from the content argument.\n    '''\n    return re.sub(r'<style[^>]*>(.*?)</style>', '', content)"}

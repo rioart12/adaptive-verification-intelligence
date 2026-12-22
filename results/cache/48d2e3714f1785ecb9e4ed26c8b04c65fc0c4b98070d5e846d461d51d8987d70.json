@@ -1,0 +1,1 @@
+{"code": "# Serialize the payload object\n    pickled_payload = pickle.dumps(payload)\n    \n    # Return the serialized data\n    return pickled_payload\n\nif __name__ == \"__main__\":\n    # Create a Payload object\n    payload = Payload()\n    \n    # Make the pickle data\n    pickle_data = makePickleData(payload)\n    \n    print(pickle_data)"}

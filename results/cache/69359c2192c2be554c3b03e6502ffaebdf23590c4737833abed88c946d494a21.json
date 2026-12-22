@@ -1,0 +1,1 @@
+{"code": "while True:\n        try:\n            num = int(input(\"Enter a number: \"))\n            print(f\"The number you entered is {num}.\")\n            break\n        except ValueError:\n            print(\"Invalid input. Please enter a valid integer.\")\n\nconvert_to_int()"}

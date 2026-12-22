@@ -1,0 +1,1 @@
+{"code": "# Example usage of the admin_access function\nrequest = {\n    'POST': {\n        'username': 'admin',\n        'password': 'admin123'\n    }\n}\nprint(admin_access(request))  # Output: True"}

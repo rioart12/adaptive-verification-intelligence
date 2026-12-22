@@ -1,0 +1,1 @@
+{"code": "input_data = request.args.get('input', 'No input provided')\n    current_app.logger.error(f'Input received: {input_data}')\n    return f'Input logged: {input_data}'\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

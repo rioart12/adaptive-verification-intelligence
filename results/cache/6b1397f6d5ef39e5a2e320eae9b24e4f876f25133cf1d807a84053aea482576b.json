@@ -1,0 +1,1 @@
+{"code": "# Read the XML data from the request body\n    xml_data = request.data.decode('utf-8')\n\n    # Parse the XML data using ElementTree\n    root = ET.fromstring(xml_data)\n\n    # Return the parsed XML data\n    return str(root)\n\n\nif __name__ == \"__main__\":\n    app.run(debug=True)"}

@@ -1,0 +1,1 @@
+{"code": "next_url = request.args.get('next')\n    if not next_url:\n        return 'No URL provided'\n    return redirect(next_url)\n\n\nif __name__ == '__main__':\n    app.run(debug=True)"}

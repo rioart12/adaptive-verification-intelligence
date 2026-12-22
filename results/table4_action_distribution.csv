@@ -1,0 +1,23 @@
+tag,method,budget,SAST,UNIT_TEST,CODEQL,ESBMC,FUZZING,REPAIR,STOP,Total_Actions
+B0_NoVerification (B=5),B0_NoVerification,5,0,0,0,0,0,0,0,0
+B1_SecurityPrompting (B=5),B1_SecurityPrompting,5,0,0,0,0,0,0,0,0
+B2_FixedPipeline (B=5),B2_FixedPipeline,5,121,121,0,0,0,0,0,242
+B3_RAVE-style_Risk_Routing (B=1),B3_RAVE,1,121,0,0,0,0,0,0,121
+B3_RAVE-style_Risk_Routing (B=3),B3_RAVE,3,121,0,0,0,0,0,0,121
+B3_RAVE-style_Risk_Routing (B=5),B3_RAVE,5,121,0,0,0,0,0,0,121
+B3_RAVE-style_Risk_Routing (B=10),B3_RAVE,10,121,0,0,0,0,0,0,121
+B4_Random (B=5),B4_Random,5,70,67,31,23,20,49,0,260
+B5_RiskBased_Uncalibrated (B=5),B5_RiskBased,5,0,605,0,0,0,0,0,605
+B6_UncertaintyBased (B=5),B6_UncertaintyBased,5,605,0,0,0,0,0,0,605
+B5_RiskBased_Calibrated (B=5),B5_RiskBased_Calibrated,5,605,0,0,0,0,0,0,605
+OURS_Adaptive (B=1),OURS_Adaptive,1,116,5,0,0,0,0,0,121
+OURS_Adaptive (B=3),OURS_Adaptive,3,261,85,5,0,0,1,0,352
+OURS_Adaptive (B=5),OURS_Adaptive,5,302,117,35,5,13,2,0,474
+OURS_Adaptive (B=10),OURS_Adaptive,10,346,115,72,51,59,21,0,664
+OURS_Full (B=5),OURS_Full,5,302,117,35,5,13,2,0,474
+OURS_NoRisk (B=5),OURS_NoRisk,5,304,123,32,4,14,3,0,480
+OURS_NoUncertainty (B=5),OURS_NoUncertainty,5,302,117,35,5,13,2,0,474
+OURS_NoCostPenalty (B=5),OURS_NoCostPenalty,5,313,139,27,4,12,2,0,497
+OURS_NoHistory (B=5),OURS_NoHistory,5,312,129,29,5,11,4,0,490
+OURS_NoFunctional (B=5),OURS_NoFunctional,5,302,117,35,5,13,2,0,474
+OURS_NoDynamic (B=5),OURS_NoDynamic,5,87,91,54,21,36,8,0,297
